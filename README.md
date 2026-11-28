@@ -16,8 +16,8 @@ The iPhone app is in testing through TestFlight, by invitation.
 ## Set it up
 
 1. **Install on the computer.**
-   - **Windows:** run `ShootChute-Setup.exe`. Windows will say the publisher is unknown, because the app isn't signed yet: click **More info**, then **Run anyway**. It asks for permission once, to let the phone through the firewall.
-   - **Mac:** unzip and open `ShootChute`. The first time, macOS will refuse to open it: go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
+   - **Windows:** run `ShootChute-Setup.exe`. It's signed by its maker, Joe Riehl. Because the app is new, Windows may still say it doesn't recognize it for a while: click **More info**, check the publisher reads joseph riehl, then **Run anyway**. It asks for permission once, to let the phone through the firewall.
+   - **Mac:** unzip and open `ShootChute`. It's signed and checked by Apple, so macOS only asks once whether you want to open an app downloaded from the internet: click **Open**.
 2. **A page with a code opens.** Leave it on screen.
 3. **On the iPhone,** open ShootChute, go to Settings, tap **Pair with a computer** and point the phone at the code.
 4. **Done.** What you capture lands in a `ShootChute` folder in your home folder, sorted by kind. The page has a button that opens it.
