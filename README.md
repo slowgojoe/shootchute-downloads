@@ -2,6 +2,8 @@
 
 ShootChute is an iPhone app that sends photos, scans, videos, voice memos and files straight to a folder on your own computer. This page is where you get the computer half: a small app that receives what the phone sends.
 
+On the phone it's one camera: photo and video on the same screen with all your lenses, zoom, focus, flash, a timer and the front camera, plus a page scanner, voice memos and uploads.
+
 Nothing goes through a cloud service. The phone sends to your computer directly, encrypted.
 
 ## Download
